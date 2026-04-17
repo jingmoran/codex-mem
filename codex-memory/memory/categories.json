@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "updated_at": "2026-04-14T13:27:04Z",
+  "categories": {
+    "user-preferences": {
+      "description": "用户稳定偏好、习惯和风格要求。",
+      "keywords": [
+        "偏好",
+        "习惯",
+        "风格",
+        "preference",
+        "style"
+      ],
+      "load_hint": "任务依赖用户习惯、表达方式或执行偏好时加载。",
+      "created_at": "2026-04-14T13:27:04Z",
+      "updated_at": "2026-04-14T13:27:04Z"
+    },
+    "environment": {
+      "description": "工作区路径、本地工具、运行环境和系统约束。",
+      "keywords": [
+        "环境",
+        "目录",
+        "路径",
+        "workspace",
+        "tooling"
+      ],
+      "load_hint": "涉及路径、本地配置或环境约束时加载。",
+      "created_at": "2026-04-14T13:27:04Z",
+      "updated_at": "2026-04-14T13:27:04Z"
+    },
+    "project-context": {
+      "description": "项目级约束、约定、长期决策和仓库上下文。",
+      "keywords": [
+        "项目",
+        "仓库",
+        "约束",
+        "repo",
+        "project"
+      ],
+      "load_hint": "任务明确落在某个项目或仓库内时加载。",
+      "created_at": "2026-04-14T13:27:04Z",
+      "updated_at": "2026-04-14T13:27:04Z"
+    },
+    "workflows": {
+      "description": "可复用流程、清单和标准执行套路。",
+      "keywords": [
+        "流程",
+        "步骤",
+        "清单",
+        "workflow",
+        "process"
+      ],
+      "load_hint": "任务遵循固定步骤或可复用流程时加载。",
+      "created_at": "2026-04-14T13:27:04Z",
+      "updated_at": "2026-04-14T13:27:04Z"
+    },
+    "corrections": {
+      "description": "纠错结论、历史失误和防回归经验。",
+      "keywords": [
+        "纠错",
+        "错误",
+        "教训",
+        "correction",
+        "lesson"
+      ],
+      "load_hint": "相似任务过去出现过错误或用户纠正时加载。",
+      "created_at": "2026-04-14T13:27:04Z",
+      "updated_at": "2026-04-14T13:27:04Z"
+    },
+    "facts": {
+      "description": "稳定事实、术语和背景知识。",
+      "keywords": [
+        "事实",
+        "术语",
+        "背景",
+        "fact",
+        "glossary"
+      ],
+      "load_hint": "任务需要稳定背景知识或术语解释时加载。",
+      "created_at": "2026-04-14T13:27:04Z",
+      "updated_at": "2026-04-14T13:27:04Z"
+    },
+    "prompts": {
+      "description": "可复用提示词片段、消息模板和写作套路。",
+      "keywords": [
+        "提示词",
+        "模板",
+        "片段",
+        "prompt",
+        "template"
+      ],
+      "load_hint": "任务适合复用提示模板或固定消息结构时加载。",
+      "created_at": "2026-04-14T13:27:04Z",
+      "updated_at": "2026-04-14T13:27:04Z"
+    },
+    "temporary": {
+      "description": "临时工作记忆，可后续晋升或归档。",
+      "keywords": [
+        "临时",
+        "草稿",
+        "便签",
+        "temporary",
+        "scratch"
+      ],
+      "load_hint": "只有当前任务明确依赖最近短期上下文时才加载。",
+      "created_at": "2026-04-14T13:27:04Z",
+      "updated_at": "2026-04-14T13:27:04Z"
+    }
+  }
+}

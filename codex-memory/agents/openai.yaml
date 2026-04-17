@@ -1,0 +1,6 @@
+interface:
+  display_name: "Codex 记忆系统"
+  short_description: "默认自动预读记忆并沉淀经验的全局任务记忆系统"
+  default_prompt: "Use $codex-memory 默认在进入实质任务前自动准备记忆摘要，并在结束后沉淀新的长期记忆。"
+policy:
+  allow_implicit_invocation: true
